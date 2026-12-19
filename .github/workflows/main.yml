@@ -1,4 +1,4 @@
-name: Run dbt on Snowflake
+name: Run dbt on Snowflake1
 
 on:
   push:
