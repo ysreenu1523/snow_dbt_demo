@@ -44,12 +44,14 @@ jobs:
 
       - name: Test Snowflake Connection
         run: dbt debug --project-dir .
+      
+      - name: Run dbt Seed
+        run: dbt seed --profiles-dir .
 
       - name: Run dbt Models
         run: dbt run --project-dir .
 
-      - name: Run dbt Seed
-        run: dbt seed --profiles-dir .
+
 
       - name: Test dbt Models
         run: dbt test --project-dir .
