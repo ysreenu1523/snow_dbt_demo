@@ -72,3 +72,45 @@ Runtime Error
 [0m15:35:56.962385 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002695965B6F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000269596D0950>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026959641260>]}
 [0m15:35:56.964243 [debug] [MainThread]: Flushing usage events
 [0m15:35:58.723179 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m14:23:41.735694 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FE4A328EC0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FE4AD816D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FE4C447ED0>]}
+
+
+============================== 14:23:41.761850 | 5a4fe8a4-bbac-46b4-97f7-c49e37f2bfcc ==============================
+[0m14:23:41.761850 [info ] [MainThread]: Running with dbt=1.11.8
+[0m14:23:41.763613 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\SREENU\\.dbt', 'use_colors': 'True', 'invocation_command': 'dbt debug', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m14:23:41.833248 [info ] [MainThread]: dbt version: 1.11.8
+[0m14:23:41.834719 [info ] [MainThread]: python version: 3.13.0
+[0m14:23:41.836244 [info ] [MainThread]: python path: E:\dbt_snowflake\venv\Scripts\python.exe
+[0m14:23:41.837298 [info ] [MainThread]: os info: Windows-10-10.0.19045-SP0
+[0m14:23:41.852309 [info ] [MainThread]: Error importing adapter: No module named 'dbt.adapters.mysql'
+[0m14:23:46.701404 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m14:23:46.702877 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m14:23:46.704091 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m14:23:46.888122 [info ] [MainThread]: Using profiles dir at C:\Users\SREENU\.dbt
+[0m14:23:46.889348 [info ] [MainThread]: Using profiles.yml file at C:\Users\SREENU\.dbt\profiles.yml
+[0m14:23:46.890353 [info ] [MainThread]: Using dbt_project.yml file at E:\snow_dbt_demo\dbt_project.yml
+[0m14:23:46.891402 [info ] [MainThread]: Configuration:
+[0m14:23:46.892391 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m14:23:46.893362 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m14:23:46.895176 [info ] [MainThread]: Required dependencies:
+[0m14:23:46.896790 [debug] [MainThread]: Executing "git --help"
+[0m14:23:47.102807 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m14:23:47.104694 [debug] [MainThread]: STDERR: "b''"
+[0m14:23:47.105780 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m14:23:47.107412 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m14:23:47.109256 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m14:23:47.110972 [info ] [MainThread]: Could not load dbt_project.yml
+Profile loading failed for the following reason:
+Runtime Error
+  Credentials in profile "dbt_project", target "dev" invalid: Runtime Error
+    Could not find adapter type mysql!
+
+
+[0m14:23:47.112771 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <E:\snow_dbt_demo\dbt_project.yml> not found
+
+[0m14:23:47.117437 [debug] [MainThread]: Command `dbt debug` failed at 14:23:47.116929 after 5.64 seconds
+[0m14:23:47.118988 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FE4D61B6F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FE4D690950>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FE4D601260>]}
+[0m14:23:47.121066 [debug] [MainThread]: Flushing usage events
+[0m14:23:48.687684 [debug] [MainThread]: An error was encountered while trying to flush usage events
